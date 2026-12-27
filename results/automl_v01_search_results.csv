@@ -1,9 +1,0 @@
-Model,Features,MAE_USD
-Tree (depth=14),all,94.28689994209101
-Ridge (alpha=1),all,96.48970633307931
-Ridge (alpha=10),all,96.65223184283003
-Tree (depth=8),all,102.55128750887708
-Tree (depth=8),40,104.12500950271681
-Tree (depth=14),40,104.89030817439556
-Ridge (alpha=1),40,105.65317377744196
-Ridge (alpha=10),40,105.68203347046035
