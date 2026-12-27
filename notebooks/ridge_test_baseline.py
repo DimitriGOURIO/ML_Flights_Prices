@@ -10,7 +10,7 @@ from sklearn.metrics import mean_absolute_error, r2_score
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
-DATA_FILE = Path(__file__).resolve().parent.parent / "data" / "flight_prices_clean.csv"
+DATA_FILE = Path(__file__).resolve().parent.parent / "data" / "flight_prices_clean.zip"
 
 numeric = [
     "isBasicEconomy", "isNonStop", "seatsRemaining", "elapsedDays",
