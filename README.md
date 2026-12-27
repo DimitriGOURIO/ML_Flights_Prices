@@ -48,7 +48,7 @@ The Ridge test score was computed after the project with the same data and prepr
 |---|---|
 | `notebooks/` | Extraction, preprocessing and baselines, model development, final evaluation |
 | `results/` | Tables and figures |
-| `data/` | Cleaned dataset (zipped) |
+| `data/` | Raw sample (two parts) and cleaned dataset, zipped |
 | `report/`, `slides/` | Final report and presentation |
 
 ## Run the project
@@ -57,10 +57,13 @@ The Ridge test score was computed after the project with the same data and prepr
 pip install -r requirements.txt
 ```
 
-1. Unzip `data/flight_prices_clean.zip` into `data/`.
-2. Run `03_Model_Development.ipynb`, then `04_Final_Evaluation.ipynb` from the `notebooks/` folder.
+Python 3.10 to 3.14. Open the `notebooks/` folder in Jupyter and run the notebooks in order, from 01 to 04 (about one minute each at most). They read the zip files directly, so there is nothing to unzip. Notebooks 03 and 04 can also be run on their own.
 
-Notebook 02 also needs the raw sample (132 MB), which is too large for GitHub. To rebuild it, run notebook 01 on Kaggle with the [original dataset](https://www.kaggle.com/datasets/dilwong/flightprices) and place `flight_prices_raw_350k.csv` in `data/`.
+Notebook 01 shows how the sample was drawn from the original 31 GB file. Outside Kaggle, it only displays a preview.
+
+## Data
+
+[Flight Prices](https://www.kaggle.com/datasets/dilwong/flightprices) by Dillon Wong, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This repository contains a random sample of 350,000 rows, split into two files because of GitHub's size limit, and a cleaned version of it.
 
 ## Use of AI tools
 
